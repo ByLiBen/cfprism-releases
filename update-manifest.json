@@ -19,6 +19,23 @@
       ]
     },
     {
+      "tag_name": "v1.1.20",
+      "name": "cfprism v1.1.20",
+      "body": "# cfprism v1.1.20\n\n## 全量复核耗时修复\n\n- 修复 v1.1.19 将端口的全部初筛记录都逐个下载复核的问题。完整复核现在遵循候选池上限，默认每端口最多 100 个候选。\n- 443 端口初筛可能产生数千条记录，但不会再把全部记录串行下载。每组仍会完整复核配置允许的候选池，再参与每组和最终优选。\n- 修复保留每组优选数量和最终优选数量的决选逻辑。\n\n## Windows AMD64 离线包\n\n- 文件名为 cfbest-sub-gui-offline-windows-amd64.zip\n- ZIP SHA-256 为 53d235df143447024413480c3e6b678dd81939155b721a5b71f330750be083f4\n- GUI SHA-256 为 1235369019ae57eed0ba2639cd1621a19527d951f568e8a51074d9dabe74f145\n- 随包提供 CloudflareSpeedTest v2.3.5 和 Mihomo v1.19.34\n\n请完整解压后运行 cfbest-sub-gui.exe。\n",
+      "html_url": "https://github.com/ByLiBen/cfprism-releases/releases/tag/v1.1.20",
+      "draft": false,
+      "prerelease": false,
+      "published_at": "2026-11-28T07:41:04Z",
+      "assets": [
+        {
+          "name": "cfbest-sub-gui-offline-windows-amd64.zip",
+          "size": 31725223,
+          "digest": "sha256:53d235df143447024413480c3e6b678dd81939155b721a5b71f330750be083f4",
+          "browser_download_url": "https://github.com/ByLiBen/cfprism-releases/releases/download/v1.1.20/cfbest-sub-gui-offline-windows-amd64.zip"
+        }
+      ]
+    },
+    {
       "tag_name": "v1.1.19",
       "name": "cfprism v1.1.19",
       "body": "# cfprism v1.1.19\n\n## Colo 识别与线路优选\n\n- Windows 桌面版按端口复核全部初筛候选，每个端口取该组的前几名。排名同时考虑首字节等待和下载速度，Colo 优先取自同一次下载响应。\n- 「高级设置 → 挖掘策略」新增「每组优选数量」和「最终优选数量」，默认分别为 10 和 60。各组入围总数超过最终数量时统一复测，取最终排名靠前的 IP 和端口组合。入围总数在限额内时直接合并。\n- 一键优化按订阅实际使用的端口决选，并用入围组合生成优选节点。升级后的首次 Colo 识别会重新生成画像。全量复核的耗时取决于候选数量。\n\n## Windows AMD64 离线包\n\n- 文件名为 cfbest-sub-gui-offline-windows-amd64.zip\n- ZIP SHA-256 为 32e851db1a1d9b4dfa0230ab25883920723a9c3743f923d3ae7531ecfe1c0f67\n- GUI SHA-256 为 587b11562668aea3ed132db75a65d5cff0ac7b278bdcb9392e0e98e57ae4ee28\n- 随包提供 CloudflareSpeedTest v2.3.5 和 Mihomo v1.19.34\n\n请完整解压后运行 cfbest-sub-gui.exe。\n",
