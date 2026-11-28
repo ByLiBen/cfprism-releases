@@ -2,6 +2,23 @@
   "schema_version": 1,
   "releases": [
     {
+      "tag_name": "v1.1.19",
+      "name": "cfprism v1.1.19",
+      "body": "# cfprism v1.1.19\n\n## Colo 识别与线路优选\n\n- Windows 桌面版按端口复核全部初筛候选，每个端口取该组的前几名。排名同时考虑首字节等待和下载速度，Colo 优先取自同一次下载响应。\n- 「高级设置 → 挖掘策略」新增「每组优选数量」和「最终优选数量」，默认分别为 10 和 60。各组入围总数超过最终数量时统一复测，取最终排名靠前的 IP 和端口组合。入围总数在限额内时直接合并。\n- 一键优化按订阅实际使用的端口决选，并用入围组合生成优选节点。升级后的首次 Colo 识别会重新生成画像。全量复核的耗时取决于候选数量。\n\n## Windows AMD64 离线包\n\n- 文件名为 cfbest-sub-gui-offline-windows-amd64.zip\n- ZIP SHA-256 为 32e851db1a1d9b4dfa0230ab25883920723a9c3743f923d3ae7531ecfe1c0f67\n- GUI SHA-256 为 587b11562668aea3ed132db75a65d5cff0ac7b278bdcb9392e0e98e57ae4ee28\n- 随包提供 CloudflareSpeedTest v2.3.5 和 Mihomo v1.19.34\n\n请完整解压后运行 cfbest-sub-gui.exe。\n",
+      "html_url": "https://github.com/ByLiBen/cfprism-releases/releases/tag/v1.1.19",
+      "draft": false,
+      "prerelease": false,
+      "published_at": "2026-11-28T05:58:37Z",
+      "assets": [
+        {
+          "name": "cfbest-sub-gui-offline-windows-amd64.zip",
+          "size": 31725659,
+          "digest": "sha256:32e851db1a1d9b4dfa0230ab25883920723a9c3743f923d3ae7531ecfe1c0f67",
+          "browser_download_url": "https://github.com/ByLiBen/cfprism-releases/releases/download/v1.1.19/cfbest-sub-gui-offline-windows-amd64.zip"
+        }
+      ]
+    },
+    {
       "tag_name": "v1.1.18",
       "name": "cfprism v1.1.18",
       "body": "# cfprism v1.1.18\n\n## 打开即用\n\n- 桌面版启动后直接进入控制台，移除账号登录页、账号信息与退出登录入口。\n- 移除软件登录、在线会话校验和授权到期限制，测速、订阅导出、本地订阅服务及自动刷新计划不再依赖软件账号。\n- 命令行版无需提供软件账号、密码或登录环境变量，启动后即可使用。\n- 保留订阅源自身的访问凭据及订阅接口、Linux Web 服务的访问令牌规则。\n\n## Windows AMD64 离线包\n\n- 文件：`cfbest-sub-gui-offline-windows-amd64.zip`\n- SHA-256：`acd0d0169af85b475b7b26d03215eca9dfe3610f65b6f6926108da0d63863c89`\n- GUI SHA-256：`05b38a8517d687ae97f9106be091e2e08967b73868ca47b69e1cd95e853c36eb`\n- 随包 CloudflareSpeedTest：`v2.3.5`\n- 随包 Mihomo：`v1.19.33`\n\n请完整解压后运行 `cfbest-sub-gui.exe`，不要直接在压缩包内运行。\n\nv1.1.1 及后续客户端可通过软件内更新升级；v1.1.0 及更早客户端需手动安装一次新版。\n",
